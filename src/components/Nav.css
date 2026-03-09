@@ -1,0 +1,73 @@
+.parent-1 {
+    justify-content: center;
+    display: flex;
+    justify-content: end;
+    gap: 180px;
+    align-items: center;
+    border-bottom: 3px solid black;
+    padding-bottom: 20px;
+}
+
+.num {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+
+.btb button {
+    width: 238px;
+    height: 36px;
+    background-color: #01AEE7;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 15px;
+    text-transform: uppercase;
+    border: none;
+}
+
+nav {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+
+.active:hover {
+    border-bottom: 4px solid #01AEE7;
+    color: black;
+}
+
+.active {
+    text-decoration: none;
+    color: black;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 15px;
+    text-transform: uppercase;
+    padding-bottom: 30px;
+    border-bottom: 4px solid #01AEE7;
+}
+
+.act {
+    text-decoration: none;
+    color: black;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 15px;
+    text-transform: uppercase;
+    padding-bottom: 30px;
+}
+
+.act:hover{
+    color: black;
+}
+

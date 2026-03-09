@@ -1,0 +1,230 @@
+.bg-img {
+    background-image: url('./img/img1.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 672px;
+}
+
+.center {
+    width: 861px;
+    height: 256px;
+    text-align: center;
+    align-items: center;
+    padding-top: 160px;
+    margin: 0 auto;
+}
+
+.play {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    background-color: #01AEE7;
+    padding-top: 25px;
+    padding-left: 16px;
+    box-shadow: 3px 3px 14px 6px white;
+    margin: 0 auto;
+}
+
+.text-1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 50px;
+    color: white;
+    text-transform: uppercase;
+    margin-right: 100px;
+}
+
+.text-2 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 35px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0 auto;
+    padding-top: 68px;
+    color: white;
+    padding-bottom: 69px;
+}
+
+#bir {
+    background-color: #01AEE7;
+}
+
+#ikki {
+    background-color: #01AEE7;
+}
+
+.gap {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: yellow;
+    text-transform: uppercase;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.gap3 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 27px;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    padding-bottom: 40px;
+}
+
+.gap2 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 35px;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    padding-bottom: 40px;
+}
+
+.bg-img2 {
+    background-image: url('./img/bg.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 969px;
+    padding-top: 100px;
+}
+
+.box-text {
+    width: 1030px;
+    height: 768px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.box-text {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    text-transform: capitalize;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.box-cont {
+    width: 90%;
+    height: 90%;
+    margin: 0 auto;
+}
+
+#two {
+    display: flex;
+}
+
+.box-right {
+    background-color: rgba(128, 128, 128, 0.346);
+    width: 954.1322021484375px;
+    height: 662px;
+    padding-top: 140px;
+}
+
+.right-cont {
+    width: 528px;
+    height: 369px;
+    margin: 0 auto;
+}
+
+.tit1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 28px;
+    color: #01AEE7;
+    text-transform: uppercase;
+    margin-bottom: 48px;
+}
+
+.tit2 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 25px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.tit3 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 25px;
+    color: #01AEE7;
+    text-transform: lowercase;
+    margin-bottom: 10px;
+}
+
+.tit4 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 25px;
+    text-transform: capitalize;
+    margin-bottom: 48px;
+}
+
+.tit5 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 25px;
+    color: #01AEE7;
+    text-transform: capitalize;
+}
+
+.ramp {
+    width: 295px;
+    height: 456px;
+}
+
+.title1 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    color: #01AEE7;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.title2 {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 14px;
+}
+
+#nine {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.parent-boxes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.parent-boxes2 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
